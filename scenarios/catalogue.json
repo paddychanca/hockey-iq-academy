@@ -1,0 +1,192 @@
+[
+  {
+    "id": "SC-001",
+    "title": "Scan before receiving",
+    "category": "Scanning",
+    "position": "Both",
+    "difficulty": "Beginner",
+    "description": "A pass is coming while a defender closes. Check your shoulder before receiving.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Scan and move into open ice",
+      "Watch only the puck"
+    ],
+    "explanation": "You identify pressure and an exit before receiving.",
+    "layout": 0
+  },
+  {
+    "id": "PB-001",
+    "title": "Win puck-side positioning",
+    "category": "Puck battles",
+    "position": "Both",
+    "difficulty": "Beginner",
+    "description": "Two players race for a loose puck near the boards.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Skate to gain legal puck-side position",
+      "Fight the opponent's stick first"
+    ],
+    "explanation": "Moving your feet gives you access to the puck.",
+    "layout": 1
+  },
+  {
+    "id": "PB-002",
+    "title": "Protect the puck",
+    "category": "Puck battles",
+    "position": "Both",
+    "difficulty": "Intermediate",
+    "description": "A defender closes as you collect the puck.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Turn away and shield the puck",
+      "Expose the puck toward pressure"
+    ],
+    "explanation": "Keep your body between pressure and puck without illegal contact.",
+    "layout": 2
+  },
+  {
+    "id": "OF-001",
+    "title": "Support behind the net",
+    "category": "Offense",
+    "position": "Forward",
+    "difficulty": "Beginner",
+    "description": "Your teammate has the puck behind the net.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Find an open passing lane in the slot",
+      "Follow your teammate behind the net"
+    ],
+    "explanation": "Spacing gives the puck carrier a useful option.",
+    "layout": 3
+  },
+  {
+    "id": "OF-002",
+    "title": "Create a passing lane",
+    "category": "Offense",
+    "position": "Forward",
+    "difficulty": "Intermediate",
+    "description": "A defender blocks the direct pass to you.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move laterally into a clear lane",
+      "Stay behind the defender"
+    ],
+    "explanation": "Change your angle to become available.",
+    "layout": 4
+  },
+  {
+    "id": "DF-001",
+    "title": "Protect the net front",
+    "category": "Defense",
+    "position": "Defense",
+    "difficulty": "Beginner",
+    "description": "Your partner pressures the puck carrier near the boards.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Stay between the open attacker and net",
+      "Chase the same puck carrier"
+    ],
+    "explanation": "Protect the dangerous area while your partner pressures.",
+    "layout": 5
+  },
+  {
+    "id": "DF-002",
+    "title": "Defend a two-on-one",
+    "category": "Defense",
+    "position": "Defense",
+    "difficulty": "Advanced",
+    "description": "Two attackers approach with one defender back.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Stay inside and manage the passing lane",
+      "Commit early to the puck carrier"
+    ],
+    "explanation": "Delay and protect the middle while reading the puck carrier.",
+    "layout": 6
+  },
+  {
+    "id": "BO-001",
+    "title": "Winger breakout support",
+    "category": "Breakouts",
+    "position": "Forward",
+    "difficulty": "Intermediate",
+    "description": "Your defender retrieves the puck under pressure.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Offer a visible outlet with an exit plan",
+      "Skate away without checking pressure"
+    ],
+    "explanation": "Provide a reachable passing option and scan before receiving.",
+    "layout": 7
+  },
+  {
+    "id": "TR-001",
+    "title": "React to a turnover",
+    "category": "Transitions",
+    "position": "Both",
+    "difficulty": "Intermediate",
+    "description": "Your team loses possession near the blue line.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Recover toward the middle and identify threats",
+      "Keep skating toward the attacking net"
+    ],
+    "explanation": "Switch quickly to defensive responsibilities.",
+    "layout": 8
+  },
+  {
+    "id": "RC-001",
+    "title": "Recover after a missed chance",
+    "category": "Recovery",
+    "position": "Both",
+    "difficulty": "Advanced",
+    "description": "You miss a loose puck and the opponent gains control.",
+    "createdAt": "2026-12-02",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Contain and deny the dangerous route",
+      "Reach repeatedly from behind"
+    ],
+    "explanation": "Recover position and wait for a legal opportunity.",
+    "layout": 9
+  }
+]
