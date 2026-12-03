@@ -188,5 +188,119 @@
     ],
     "explanation": "Recover position and wait for a legal opportunity.",
     "layout": 9
+  },
+  {
+    "id": "HIQ-261203-01",
+    "title": "Don't follow your partner",
+    "category": "Defense",
+    "position": "Defense",
+    "difficulty": "Beginner",
+    "description": "Your partner challenges an opponent in the corner while another attacker waits in front of your net. Where should you move?",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move between the open attacker and the net",
+      "Join your partner in the corner"
+    ],
+    "explanation": "Protect the dangerous scoring area while your partner pressures the puck.",
+    "layout": 5
+  },
+  {
+    "id": "HIQ-261203-02",
+    "title": "Become the outlet",
+    "category": "Breakouts",
+    "position": "Forward",
+    "difficulty": "Intermediate",
+    "description": "Your defenseman has recovered the puck. An opponent closes from the middle, but the near-side boards are open.",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move toward the boards and face the puck",
+      "Skate toward the far blue line"
+    ],
+    "explanation": "Create a short visible passing option away from the forechecker.",
+    "layout": 7
+  },
+  {
+    "id": "HIQ-261203-03",
+    "title": "Look behind you",
+    "category": "Scanning",
+    "position": "Defense",
+    "difficulty": "Intermediate",
+    "description": "A teammate is closer to a loose puck in your corner, but an opponent is approaching behind you toward the slot.",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Check your shoulder and protect the inside lane",
+      "Race your teammate to the loose puck"
+    ],
+    "explanation": "Let your teammate retrieve while tracking the dangerous off-puck attacker.",
+    "layout": 5
+  },
+  {
+    "id": "HIQ-261203-04",
+    "title": "When staying becomes going",
+    "category": "Defense",
+    "position": "Forward",
+    "difficulty": "Advanced",
+    "description": "You protect the slot while D1 battles in the corner. D2 returns to the net front and calls for support. The puck becomes loose on the inside edge of the battle and you have a clear path.",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Confirm D2 has the slot, then collect the loose puck",
+      "Stay in the slot even after D2 establishes coverage"
+    ],
+    "explanation": "Your responsibility changes when coverage changes. You can now provide useful puck support.",
+    "layout": 1
+  },
+  {
+    "id": "HIQ-261203-05",
+    "title": "The abandoned blue line",
+    "category": "Transitions",
+    "position": "Defense",
+    "difficulty": "Advanced",
+    "description": "At the offensive blue line, your partner has pinched and your high forward is below the puck. An opponent gains control with a teammate breaking up ice.",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Retreat toward the middle and maintain a defensive gap",
+      "Pinch toward the puck carrier"
+    ],
+    "explanation": "Without high support, protect the middle rather than risk a second pinch.",
+    "layout": 8
+  },
+  {
+    "id": "HIQ-261203-06",
+    "title": "Backcheck the threat",
+    "category": "Transitions",
+    "position": "Forward",
+    "difficulty": "Advanced",
+    "description": "Your teammate is already pressuring the puck carrier on a rush. An unmarked attacker is skating through the middle toward your net.",
+    "createdAt": "2026-12-03",
+    "version": 1,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Recover inside and cover the open attacker",
+      "Chase the puck carrier alongside your teammate"
+    ],
+    "explanation": "Track the uncovered scoring threat while your teammate pressures the puck.",
+    "layout": 6
   }
 ]
