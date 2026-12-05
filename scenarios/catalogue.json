@@ -2079,5 +2079,1373 @@
     ],
     "explanation": "The centre receives in stride away from pressure.",
     "layout": 0
+  },
+  {
+    "id": "HIQ-261204-01",
+    "title": "Wall or middle?",
+    "difficulty": "Beginner",
+    "position": "Forward",
+    "category": "Breakouts",
+    "playerLabels": [
+      "F1",
+      "F1",
+      "D1",
+      "F2"
+    ],
+    "description": "You are blue F1. Blue D1 has the puck near the left corner. Red F1 blocks the wall and red F2 is high on the right. Move into a visible inside outlet.",
+    "scene": [
+      [
+        65,
+        150
+      ],
+      [
+        45,
+        110
+      ],
+      [
+        65,
+        55
+      ],
+      [
+        65,
+        55
+      ],
+      [
+        310,
+        180
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Move diagonally into the open middle",
+        "score": 2,
+        "end": [
+          [
+            150,
+            145
+          ],
+          [
+            65,
+            100
+          ],
+          [
+            75,
+            65
+          ],
+          [
+            150,
+            145
+          ],
+          [
+            280,
+            170
+          ]
+        ],
+        "feedback": "D1 finds your stick away from wall pressure.",
+        "recovery": {
+          "prompt": "Red F2 approaches from the right.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Return the puck to D1 if the lane remains clear",
+              "end": [
+                [
+                  135,
+                  130
+                ],
+                [
+                  85,
+                  100
+                ],
+                [
+                  90,
+                  65
+                ],
+                [
+                  90,
+                  65
+                ],
+                [
+                  210,
+                  150
+                ]
+              ],
+              "score": 2,
+              "feedback": "A return pass keeps possession."
+            },
+            {
+              "id": "b0r1",
+              "label": "Carry straight into F2",
+              "end": [
+                [
+                  220,
+                  150
+                ],
+                [
+                  85,
+                  100
+                ],
+                [
+                  90,
+                  65
+                ],
+                [
+                  210,
+                  150
+                ],
+                [
+                  210,
+                  150
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 can intercept."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Stay on the blocked wall",
+        "score": 0,
+        "end": [
+          [
+            45,
+            155
+          ],
+          [
+            55,
+            125
+          ],
+          [
+            75,
+            65
+          ],
+          [
+            55,
+            125
+          ],
+          [
+            280,
+            170
+          ]
+        ],
+        "feedback": "Red F1 intercepts the attempted wall pass.",
+        "recovery": {
+          "prompt": "F1 turns toward the net.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Recover inside F1",
+              "end": [
+                [
+                  95,
+                  85
+                ],
+                [
+                  65,
+                  95
+                ],
+                [
+                  75,
+                  65
+                ],
+                [
+                  65,
+                  95
+                ],
+                [
+                  250,
+                  150
+                ]
+              ],
+              "score": 2,
+              "feedback": "You close the inside lane."
+            },
+            {
+              "id": "b1r1",
+              "label": "Skate farther up the wall",
+              "end": [
+                [
+                  45,
+                  215
+                ],
+                [
+                  65,
+                  75
+                ],
+                [
+                  75,
+                  65
+                ],
+                [
+                  65,
+                  75
+                ],
+                [
+                  250,
+                  150
+                ]
+              ],
+              "score": 0,
+              "feedback": "The carrier gains room near the net."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move diagonally into the open middle",
+      "Stay on the blocked wall"
+    ],
+    "explanation": "D1 finds your stick away from wall pressure.",
+    "layout": 0
+  },
+  {
+    "id": "HIQ-261204-02",
+    "title": "Switch sides behind the net",
+    "difficulty": "Intermediate",
+    "position": "Defense",
+    "category": "Retrieval",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "D2",
+      "F2"
+    ],
+    "description": "You are blue D1 with the puck behind your net. Red F1 approaches from the left. Blue D2 is open on the right; red F2 waits high on the left.",
+    "scene": [
+      [
+        200,
+        19
+      ],
+      [
+        130,
+        65
+      ],
+      [
+        310,
+        65
+      ],
+      [
+        200,
+        19
+      ],
+      [
+        75,
+        180
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Move right and pass to D2",
+        "score": 2,
+        "end": [
+          [
+            245,
+            22
+          ],
+          [
+            170,
+            55
+          ],
+          [
+            310,
+            85
+          ],
+          [
+            310,
+            85
+          ],
+          [
+            100,
+            165
+          ]
+        ],
+        "feedback": "The puck escapes the first forechecker.",
+        "recovery": {
+          "prompt": "D2 receives and F1 turns to pursue.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Move into a safe return lane",
+              "end": [
+                [
+                  240,
+                  65
+                ],
+                [
+                  235,
+                  75
+                ],
+                [
+                  320,
+                  110
+                ],
+                [
+                  320,
+                  110
+                ],
+                [
+                  120,
+                  160
+                ]
+              ],
+              "score": 2,
+              "feedback": "D2 retains a support option."
+            },
+            {
+              "id": "b0r1",
+              "label": "Follow D2 into the same lane",
+              "end": [
+                [
+                  305,
+                  125
+                ],
+                [
+                  235,
+                  75
+                ],
+                [
+                  320,
+                  110
+                ],
+                [
+                  320,
+                  110
+                ],
+                [
+                  120,
+                  160
+                ]
+              ],
+              "score": 0,
+              "feedback": "You reduce separation."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Turn left toward F1",
+        "score": 0,
+        "end": [
+          [
+            145,
+            25
+          ],
+          [
+            145,
+            50
+          ],
+          [
+            310,
+            65
+          ],
+          [
+            145,
+            50
+          ],
+          [
+            100,
+            165
+          ]
+        ],
+        "feedback": "F1 can take the puck on the turn.",
+        "recovery": {
+          "prompt": "F1 moves toward the left post.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Recover toward the near post",
+              "end": [
+                [
+                  175,
+                  65
+                ],
+                [
+                  155,
+                  65
+                ],
+                [
+                  280,
+                  65
+                ],
+                [
+                  155,
+                  65
+                ],
+                [
+                  120,
+                  150
+                ]
+              ],
+              "score": 2,
+              "feedback": "You protect the inside route."
+            },
+            {
+              "id": "b1r1",
+              "label": "Continue behind the net",
+              "end": [
+                [
+                  95,
+                  20
+                ],
+                [
+                  175,
+                  65
+                ],
+                [
+                  280,
+                  65
+                ],
+                [
+                  175,
+                  65
+                ],
+                [
+                  120,
+                  150
+                ]
+              ],
+              "score": 0,
+              "feedback": "F1 gains an inside lane."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move right and pass to D2",
+      "Turn left toward F1"
+    ],
+    "explanation": "The puck escapes the first forechecker.",
+    "layout": 0
+  },
+  {
+    "id": "HIQ-261204-03",
+    "title": "Support the carrier without crowding",
+    "difficulty": "Intermediate",
+    "position": "Forward",
+    "category": "Support",
+    "playerLabels": [
+      "F1",
+      "F1",
+      "F2",
+      "D1"
+    ],
+    "description": "Blue F2 carries up the right side. You are blue F1 in the middle. Red F1 pursues F2 and red D1 waits ahead on the right.",
+    "scene": [
+      [
+        190,
+        130
+      ],
+      [
+        320,
+        100
+      ],
+      [
+        345,
+        135
+      ],
+      [
+        345,
+        135
+      ],
+      [
+        315,
+        215
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Move into the open left-middle lane",
+        "score": 2,
+        "end": [
+          [
+            145,
+            195
+          ],
+          [
+            325,
+            155
+          ],
+          [
+            345,
+            190
+          ],
+          [
+            145,
+            195
+          ],
+          [
+            315,
+            215
+          ]
+        ],
+        "feedback": "F2 can pass across to open ice.",
+        "recovery": {
+          "prompt": "Red D1 shifts toward you.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Pass back to F2 in the open right lane",
+              "end": [
+                [
+                  155,
+                  205
+                ],
+                [
+                  320,
+                  170
+                ],
+                [
+                  350,
+                  225
+                ],
+                [
+                  350,
+                  225
+                ],
+                [
+                  220,
+                  210
+                ]
+              ],
+              "score": 2,
+              "feedback": "The switch moves the puck away from pressure."
+            },
+            {
+              "id": "b0r1",
+              "label": "Carry into D1",
+              "end": [
+                [
+                  220,
+                  210
+                ],
+                [
+                  320,
+                  170
+                ],
+                [
+                  350,
+                  225
+                ],
+                [
+                  220,
+                  210
+                ],
+                [
+                  220,
+                  210
+                ]
+              ],
+              "score": 0,
+              "feedback": "D1 can win the puck."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Skate beside F2 on the right",
+        "score": 0,
+        "end": [
+          [
+            325,
+            185
+          ],
+          [
+            330,
+            150
+          ],
+          [
+            345,
+            190
+          ],
+          [
+            315,
+            215
+          ],
+          [
+            315,
+            215
+          ]
+        ],
+        "feedback": "The waiting defender can intercept the crowded play.",
+        "recovery": {
+          "prompt": "Red D1 gains possession.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Turn inside to defend",
+              "end": [
+                [
+                  245,
+                  165
+                ],
+                [
+                  330,
+                  150
+                ],
+                [
+                  345,
+                  180
+                ],
+                [
+                  280,
+                  180
+                ],
+                [
+                  280,
+                  180
+                ]
+              ],
+              "score": 2,
+              "feedback": "You protect the central route."
+            },
+            {
+              "id": "b1r1",
+              "label": "Continue up the right boards",
+              "end": [
+                [
+                  345,
+                  235
+                ],
+                [
+                  330,
+                  150
+                ],
+                [
+                  345,
+                  180
+                ],
+                [
+                  250,
+                  150
+                ],
+                [
+                  250,
+                  150
+                ]
+              ],
+              "score": 0,
+              "feedback": "The middle opens."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move into the open left-middle lane",
+      "Skate beside F2 on the right"
+    ],
+    "explanation": "F2 can pass across to open ice.",
+    "layout": 0
+  },
+  {
+    "id": "HIQ-261204-04",
+    "title": "Hand off the wall carrier",
+    "difficulty": "Advanced",
+    "position": "Defense",
+    "category": "Coverage rotation",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "D2",
+      "F2"
+    ],
+    "description": "You are blue D1 tracking red F1 on the right wall. Blue D2 is moving toward F1 from below. Red F2 is cutting into the slot. D2 calls that the wall is covered.",
+    "scene": [
+      [
+        280,
+        125
+      ],
+      [
+        350,
+        130
+      ],
+      [
+        335,
+        70
+      ],
+      [
+        350,
+        130
+      ],
+      [
+        150,
+        155
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Hand off F1 and track F2 inside",
+        "score": 2,
+        "end": [
+          [
+            190,
+            85
+          ],
+          [
+            350,
+            105
+          ],
+          [
+            325,
+            105
+          ],
+          [
+            350,
+            105
+          ],
+          [
+            190,
+            115
+          ]
+        ],
+        "feedback": "You cover the cut while D2 contains the carrier.",
+        "recovery": {
+          "prompt": "F1 holds the puck and F2 changes direction.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Stay goal-side of F2",
+              "end": [
+                [
+                  165,
+                  75
+                ],
+                [
+                  345,
+                  95
+                ],
+                [
+                  320,
+                  95
+                ],
+                [
+                  345,
+                  95
+                ],
+                [
+                  165,
+                  105
+                ]
+              ],
+              "score": 2,
+              "feedback": "The slot remains protected."
+            },
+            {
+              "id": "b0r1",
+              "label": "Double-team F1",
+              "end": [
+                [
+                  310,
+                  90
+                ],
+                [
+                  345,
+                  95
+                ],
+                [
+                  320,
+                  95
+                ],
+                [
+                  165,
+                  105
+                ],
+                [
+                  165,
+                  105
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 becomes available for a pass."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Stay with F1 despite the handoff",
+        "score": 0,
+        "end": [
+          [
+            325,
+            130
+          ],
+          [
+            350,
+            105
+          ],
+          [
+            325,
+            80
+          ],
+          [
+            190,
+            115
+          ],
+          [
+            190,
+            115
+          ]
+        ],
+        "feedback": "F2 receives in the uncovered slot.",
+        "recovery": {
+          "prompt": "F2 turns toward the net.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Recover inside toward the shooting lane",
+              "end": [
+                [
+                  205,
+                  75
+                ],
+                [
+                  350,
+                  100
+                ],
+                [
+                  325,
+                  80
+                ],
+                [
+                  190,
+                  85
+                ],
+                [
+                  190,
+                  85
+                ]
+              ],
+              "score": 2,
+              "feedback": "You challenge the next shot lane."
+            },
+            {
+              "id": "b1r1",
+              "label": "Keep following F1",
+              "end": [
+                [
+                  340,
+                  125
+                ],
+                [
+                  350,
+                  100
+                ],
+                [
+                  325,
+                  80
+                ],
+                [
+                  200,
+                  38
+                ],
+                [
+                  190,
+                  75
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 gets a clear shooting opportunity."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Hand off F1 and track F2 inside",
+      "Stay with F1 despite the handoff"
+    ],
+    "explanation": "You cover the cut while D2 contains the carrier.",
+    "layout": 0
+  },
+  {
+    "id": "HIQ-261204-05",
+    "title": "Delay the pressure until support arrives",
+    "difficulty": "Advanced",
+    "position": "Forward",
+    "category": "Defensive support",
+    "playerLabels": [
+      "F1",
+      "D1",
+      "D1",
+      "F2"
+    ],
+    "description": "You are blue F1 high in your zone. Red D1 has the puck near the blue line; red F2 is open in the middle. Blue D1 is below F2 and cannot yet close the passing lane.",
+    "scene": [
+      [
+        205,
+        170
+      ],
+      [
+        320,
+        220
+      ],
+      [
+        170,
+        75
+      ],
+      [
+        320,
+        220
+      ],
+      [
+        210,
+        120
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Hold the middle lane while closing gradually",
+        "score": 2,
+        "end": [
+          [
+            250,
+            165
+          ],
+          [
+            310,
+            205
+          ],
+          [
+            190,
+            90
+          ],
+          [
+            310,
+            205
+          ],
+          [
+            210,
+            120
+          ]
+        ],
+        "feedback": "You discourage the pass while D1 gets closer to F2.",
+        "recovery": {
+          "prompt": "Blue D1 now establishes coverage on F2.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Angle toward the puck carrier from inside",
+              "end": [
+                [
+                  285,
+                  185
+                ],
+                [
+                  320,
+                  195
+                ],
+                [
+                  200,
+                  100
+                ],
+                [
+                  320,
+                  195
+                ],
+                [
+                  210,
+                  125
+                ]
+              ],
+              "score": 2,
+              "feedback": "You can pressure with coverage behind you."
+            },
+            {
+              "id": "b0r1",
+              "label": "Drop beside D1",
+              "end": [
+                [
+                  190,
+                  130
+                ],
+                [
+                  320,
+                  195
+                ],
+                [
+                  200,
+                  100
+                ],
+                [
+                  320,
+                  195
+                ],
+                [
+                  210,
+                  125
+                ]
+              ],
+              "score": 0,
+              "feedback": "The puck carrier gains time."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Rush directly at the point immediately",
+        "score": 0,
+        "end": [
+          [
+            300,
+            215
+          ],
+          [
+            320,
+            205
+          ],
+          [
+            170,
+            75
+          ],
+          [
+            210,
+            120
+          ],
+          [
+            210,
+            120
+          ]
+        ],
+        "feedback": "Red D1 passes through the lane you vacated.",
+        "recovery": {
+          "prompt": "F2 receives in the middle.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Recover toward the inside passing lane",
+              "end": [
+                [
+                  230,
+                  110
+                ],
+                [
+                  320,
+                  205
+                ],
+                [
+                  185,
+                  80
+                ],
+                [
+                  210,
+                  95
+                ],
+                [
+                  210,
+                  95
+                ]
+              ],
+              "score": 2,
+              "feedback": "You help contain the next play."
+            },
+            {
+              "id": "b1r1",
+              "label": "Stay at the point",
+              "end": [
+                [
+                  310,
+                  220
+                ],
+                [
+                  320,
+                  205
+                ],
+                [
+                  185,
+                  80
+                ],
+                [
+                  200,
+                  38
+                ],
+                [
+                  210,
+                  75
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 can shoot from the slot."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Hold the middle lane while closing gradually",
+      "Rush directly at the point immediately"
+    ],
+    "explanation": "You discourage the pass while D1 gets closer to F2.",
+    "layout": 0
+  },
+  {
+    "id": "HIQ-261204-06",
+    "title": "Protect the return pass",
+    "difficulty": "Advanced",
+    "position": "Defense",
+    "category": "Transition",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "F1",
+      "F2"
+    ],
+    "description": "Blue F1 has just lost the puck near the right boards. Red F1 controls it and red F2 is moving into the middle. You are blue D1 between the attackers and your net.",
+    "scene": [
+      [
+        205,
+        105
+      ],
+      [
+        340,
+        160
+      ],
+      [
+        310,
+        165
+      ],
+      [
+        340,
+        160
+      ],
+      [
+        150,
+        190
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Hold inside and let blue F1 pressure the carrier",
+        "score": 2,
+        "end": [
+          [
+            205,
+            125
+          ],
+          [
+            335,
+            140
+          ],
+          [
+            305,
+            145
+          ],
+          [
+            335,
+            140
+          ],
+          [
+            190,
+            160
+          ]
+        ],
+        "feedback": "You deny the direct middle pass while F1 applies pressure.",
+        "recovery": {
+          "prompt": "Red F1 moves down the wall and F2 cuts across.",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Slide across while staying goal-side of F2",
+              "end": [
+                [
+                  230,
+                  95
+                ],
+                [
+                  340,
+                  95
+                ],
+                [
+                  310,
+                  110
+                ],
+                [
+                  340,
+                  95
+                ],
+                [
+                  250,
+                  135
+                ]
+              ],
+              "score": 2,
+              "feedback": "You maintain coverage of the new lane."
+            },
+            {
+              "id": "b0r1",
+              "label": "Chase the wall carrier",
+              "end": [
+                [
+                  315,
+                  95
+                ],
+                [
+                  340,
+                  95
+                ],
+                [
+                  310,
+                  110
+                ],
+                [
+                  250,
+                  135
+                ],
+                [
+                  250,
+                  135
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 becomes open in the middle."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Rush to the wall to win the puck",
+        "score": 0,
+        "end": [
+          [
+            310,
+            150
+          ],
+          [
+            340,
+            140
+          ],
+          [
+            305,
+            175
+          ],
+          [
+            190,
+            160
+          ],
+          [
+            190,
+            160
+          ]
+        ],
+        "feedback": "The carrier passes to F2 behind your pressure.",
+        "recovery": {
+          "prompt": "F2 carries toward the slot.",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Pivot and recover toward the net",
+              "end": [
+                [
+                  215,
+                  85
+                ],
+                [
+                  340,
+                  125
+                ],
+                [
+                  305,
+                  150
+                ],
+                [
+                  190,
+                  100
+                ],
+                [
+                  190,
+                  100
+                ]
+              ],
+              "score": 2,
+              "feedback": "You regain an inside angle."
+            },
+            {
+              "id": "b1r1",
+              "label": "Continue toward F1",
+              "end": [
+                [
+                  335,
+                  125
+                ],
+                [
+                  340,
+                  125
+                ],
+                [
+                  305,
+                  150
+                ],
+                [
+                  200,
+                  38
+                ],
+                [
+                  190,
+                  80
+                ]
+              ],
+              "score": 0,
+              "feedback": "F2 has a shooting lane."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-04",
+    "publishedAt": "2026-12-05T04:39:49.849Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Hold inside and let blue F1 pressure the carrier",
+      "Rush to the wall to win the puck"
+    ],
+    "explanation": "You deny the direct middle pass while F1 applies pressure.",
+    "layout": 0
   }
 ]
