@@ -1,6 +1,11 @@
 import{init,load,save,catalogue,el,node,links}from"./storage.js";await init();const s=(await catalogue()).find(x=>x.id===new URLSearchParams(location.search).get("id"));if(!s)throw Error("Unknown scenario");el("title").textContent=s.title;el("description").textContent=s.description;links(el("refs"),load().refs.filter(r=>r.id===s.id));if(s.branches){el("description").after(node("p","Branching scenario · v2 · recovery changes with your decision"));
 const q=el("question"),mode=el("mode"),ids=["player","opponent","teammate","puck","extra"];
 const svg=el("rink"),extra=document.createElementNS("http://www.w3.org/2000/svg","g");extra.id="extra";extra.innerHTML='<circle r="12" fill="#c03939"/><text y="4" text-anchor="middle" fill="white" font-size="10">O2</text>';svg.insertBefore(extra,el("puck"));
+if(Array.isArray(s.playerLabels)){
+ const actors=["player","opponent","teammate","extra"];
+ if(s.playerLabels.length!==4)throw Error("Expected four player labels");
+ actors.forEach((id,i)=>{const g=el(id);g.querySelector("text").textContent=s.playerLabels[i];if(i===0){g.querySelector("circle").setAttribute("stroke","#eab308");g.querySelector("circle").setAttribute("stroke-width","3");}});
+}
 let from=s.scene,to=from,t=2,raf=0,last=0,done=null,answers=[],began,selected,lockedMode,initialOrder,recoveryOrder;
 function shuffle(a){a=[...a];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
 function draw(){ids.forEach((id,i)=>{const p=from[i],d=to[i],k=Math.min(t/2,1),x=p[0]+(d[0]-p[0])*k,y=p[1]+(d[1]-p[1])*k;if(i===3){el(id).setAttribute("cx",x);el(id).setAttribute("cy",y)}else el(id).setAttribute("transform","translate("+x+" "+y+")")})}
