@@ -3447,5 +3447,234 @@
     ],
     "explanation": "You deny the direct middle pass while F1 applies pressure.",
     "layout": 0
+  },
+  {
+    "id": "HIQ-261222-01",
+    "title": "Stay inside when the weak-side attacker drifts",
+    "category": "Defensive coverage",
+    "position": "Defense",
+    "difficulty": "Advanced",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "D2",
+      "F2"
+    ],
+    "description": "Your net is at the top. You are blue D1 (yellow outline). Red F1 carries on the right wall while blue D2 contains from inside. Red F2 starts on the left and drifts toward the middle. Should you follow F2's starting position or protect the middle?",
+    "objective": "Adjust inside coverage as an off-puck attacker changes lanes.",
+    "scene": [
+      [
+        175,
+        100
+      ],
+      [
+        340,
+        175
+      ],
+      [
+        310,
+        150
+      ],
+      [
+        325,
+        175
+      ],
+      [
+        95,
+        175
+      ]
+    ],
+    "branches": [
+      {
+        "id": "b0",
+        "label": "Slide toward the middle and stay goal-side of F2",
+        "score": 2,
+        "end": [
+          [
+            190,
+            100
+          ],
+          [
+            315,
+            145
+          ],
+          [
+            285,
+            120
+          ],
+          [
+            300,
+            145
+          ],
+          [
+            205,
+            175
+          ]
+        ],
+        "feedback": "You remain between F2 and the net as F2 drifts inside.",
+        "recovery": {
+          "prompt": "Red F1 continues down the wall while F2 moves toward the right slot. How do you adjust?",
+          "options": [
+            {
+              "id": "b0r0",
+              "label": "Shift right while remaining inside F2",
+              "score": 2,
+              "end": [
+                [
+                  220,
+                  85
+                ],
+                [
+                  340,
+                  100
+                ],
+                [
+                  305,
+                  100
+                ],
+                [
+                  325,
+                  100
+                ],
+                [
+                  245,
+                  145
+                ]
+              ],
+              "feedback": "You keep an inside angle while D2 contains F1."
+            },
+            {
+              "id": "b0r1",
+              "label": "Move all the way to the wall",
+              "score": 0,
+              "end": [
+                [
+                  340,
+                  55
+                ],
+                [
+                  340,
+                  100
+                ],
+                [
+                  305,
+                  100
+                ],
+                [
+                  325,
+                  100
+                ],
+                [
+                  245,
+                  145
+                ]
+              ],
+              "feedback": "You leave F2 with more room in the slot."
+            }
+          ]
+        }
+      },
+      {
+        "id": "b1",
+        "label": "Move left to cover where F2 started",
+        "score": 0,
+        "end": [
+          [
+            115,
+            120
+          ],
+          [
+            315,
+            145
+          ],
+          [
+            285,
+            120
+          ],
+          [
+            300,
+            145
+          ],
+          [
+            205,
+            175
+          ]
+        ],
+        "feedback": "F2 moves away from your coverage and becomes available in the middle.",
+        "recovery": {
+          "prompt": "F2 is now in the middle and F1 still has the puck. What is your next move?",
+          "options": [
+            {
+              "id": "b1r0",
+              "label": "Recover diagonally toward the inside of F2",
+              "score": 2,
+              "end": [
+                [
+                  205,
+                  85
+                ],
+                [
+                  340,
+                  100
+                ],
+                [
+                  305,
+                  100
+                ],
+                [
+                  325,
+                  100
+                ],
+                [
+                  245,
+                  145
+                ]
+              ],
+              "feedback": "You recover toward the dangerous lane without chasing the carrier."
+            },
+            {
+              "id": "b1r1",
+              "label": "Remain on the left side",
+              "score": 0,
+              "end": [
+                [
+                  105,
+                  100
+                ],
+                [
+                  340,
+                  100
+                ],
+                [
+                  305,
+                  100
+                ],
+                [
+                  325,
+                  100
+                ],
+                [
+                  245,
+                  145
+                ]
+              ],
+              "feedback": "F2 remains open on the opposite side of your coverage."
+            }
+          ]
+        }
+      }
+    ],
+    "createdAt": "2026-12-22",
+    "publishedAt": "2026-12-22T02:53:07.803Z",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Slide toward the middle and stay goal-side of F2",
+      "Move left to cover where F2 started"
+    ],
+    "explanation": "Adjust to the attacker's current lane rather than their previous location.",
+    "layout": 0
   }
 ]
