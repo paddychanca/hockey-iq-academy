@@ -4822,5 +4822,1409 @@
   ],
   "explanation": "A controlled gap limits room without lunging.",
   "layout": 0
-}
+},
+  {
+    "title": "Move again after making a pass",
+    "category": "Offense",
+    "position": "Forward",
+    "difficulty": "Beginner",
+    "playerLabels": [
+      "F1",
+      "D1",
+      "F2",
+      "D2"
+    ],
+    "description": "The opposing net is at the top. You are blue F1 (yellow outline) just after passing to blue F2 on the left. Red D1 is facing you in the right-side lane; red D2 is guarding the net front. F2 has the puck. What do you do next?",
+    "objective": "Create a second passing option after your first pass",
+    "skillTags": [
+      "give-and-go",
+      "off-puck movement",
+      "scanning"
+    ],
+    "scene": [
+      [
+        285,
+        185
+      ],
+      [
+        265,
+        125
+      ],
+      [
+        85,
+        150
+      ],
+      [
+        102,
+        150
+      ],
+      [
+        175,
+        70
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Move into the open high-middle lane",
+        "score": 2,
+        "end": [
+          [
+            208,
+            195
+          ],
+          [
+            270,
+            145
+          ],
+          [
+            85,
+            145
+          ],
+          [
+            102,
+            145
+          ],
+          [
+            175,
+            75
+          ]
+        ],
+        "feedback": "You move away from red D1's lane and give F2 a new passing angle.",
+        "recovery": {
+          "prompt": "F2 can now see you. Red D1 is still to your right. How should you receive?",
+          "options": [
+            {
+              "label": "Meet the pass while keeping space from D1",
+              "score": 2,
+              "end": [
+                [
+                  190,
+                  187
+                ],
+                [
+                  270,
+                  160
+                ],
+                [
+                  85,
+                  145
+                ],
+                [
+                  190,
+                  166
+                ],
+                [
+                  175,
+                  75
+                ]
+              ],
+              "feedback": "The short pass reaches your stick in space. Scan before the next play.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Drift back toward D1's lane instead",
+              "score": 0,
+              "end": [
+                [
+                  230,
+                  160
+                ],
+                [
+                  275,
+                  140
+                ],
+                [
+                  85,
+                  145
+                ],
+                [
+                  102,
+                  145
+                ],
+                [
+                  175,
+                  75
+                ]
+              ],
+              "feedback": "You close your passing window. F2 keeps the puck instead of forcing a pass.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Stay where you passed from and wait",
+        "score": 0,
+        "end": [
+          [
+            285,
+            185
+          ],
+          [
+            260,
+            155
+          ],
+          [
+            85,
+            145
+          ],
+          [
+            102,
+            145
+          ],
+          [
+            175,
+            75
+          ]
+        ],
+        "feedback": "Red D1 closes the space between you and the middle. F2 still needs a useful option.",
+        "recovery": {
+          "prompt": "D1 has moved closer, and F2 still has the puck. How do you create a new lane?",
+          "options": [
+            {
+              "label": "Arc away into the empty high middle",
+              "score": 2,
+              "end": [
+                [
+                  205,
+                  207
+                ],
+                [
+                  288,
+                  145
+                ],
+                [
+                  88,
+                  145
+                ],
+                [
+                  105,
+                  145
+                ],
+                [
+                  175,
+                  75
+                ]
+              ],
+              "feedback": "You escape the defender's shadow and reopen a passing angle.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Skate straight toward D1's side",
+              "score": 0,
+              "end": [
+                [
+                  304,
+                  158
+                ],
+                [
+                  258,
+                  138
+                ],
+                [
+                  85,
+                  145
+                ],
+                [
+                  102,
+                  145
+                ],
+                [
+                  175,
+                  75
+                ]
+              ],
+              "feedback": "You stay on the defended side and make yourself hard to reach.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-01",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move into the open high-middle lane",
+      "Stay where you passed from and wait"
+    ],
+    "explanation": "You move away from red D1's lane and give F2 a new passing angle.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  },
+  {
+    "title": "Read the low-to-high pass",
+    "category": "Defensive coverage",
+    "position": "Forward",
+    "difficulty": "Intermediate",
+    "playerLabels": [
+      "F1",
+      "F1",
+      "D1",
+      "D1"
+    ],
+    "description": "Your net is at the top. Blue F1 (you, yellow outline) is high on the left. Blue D1 is protecting the low slot. Red F1 has the puck low on the right and is sending it to red D1 high on the right near the blue line. Where should you adjust?",
+    "objective": "Shift toward the high shooting lane without abandoning low coverage",
+    "skillTags": [
+      "point coverage",
+      "scanning",
+      "shooting lane"
+    ],
+    "scene": [
+      [
+        125,
+        174
+      ],
+      [
+        345,
+        78
+      ],
+      [
+        200,
+        84
+      ],
+      [
+        345,
+        96
+      ],
+      [
+        315,
+        204
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Shift across into the lane between red D1 and your net",
+        "score": 2,
+        "end": [
+          [
+            253,
+            160
+          ],
+          [
+            345,
+            84
+          ],
+          [
+            200,
+            84
+          ],
+          [
+            315,
+            187
+          ],
+          [
+            315,
+            204
+          ]
+        ],
+        "feedback": "The pass reaches red D1, but you occupy the inside shooting lane while blue D1 protects low.",
+        "recovery": {
+          "prompt": "Red D1 has the puck and starts moving left along the line. How should you respond?",
+          "options": [
+            {
+              "label": "Mirror red D1 laterally to stay between the puck and net",
+              "score": 2,
+              "end": [
+                [
+                  205,
+                  158
+                ],
+                [
+                  345,
+                  84
+                ],
+                [
+                  200,
+                  84
+                ],
+                [
+                  255,
+                  187
+                ],
+                [
+                  255,
+                  204
+                ]
+              ],
+              "feedback": "Your position tracks the new shooting angle without leaving the low slot.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Chase toward the old right-side point position",
+              "score": 0,
+              "end": [
+                [
+                  322,
+                  160
+                ],
+                [
+                  345,
+                  84
+                ],
+                [
+                  200,
+                  84
+                ],
+                [
+                  255,
+                  187
+                ],
+                [
+                  255,
+                  204
+                ]
+              ],
+              "feedback": "Red D1 moves left while you overshoot to the right, exposing the middle.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Skate down toward red F1 after the pass",
+        "score": 0,
+        "end": [
+          [
+            276,
+            99
+          ],
+          [
+            345,
+            84
+          ],
+          [
+            200,
+            84
+          ],
+          [
+            315,
+            187
+          ],
+          [
+            315,
+            204
+          ]
+        ],
+        "feedback": "You move toward the former puck carrier and give red D1 time at the point.",
+        "recovery": {
+          "prompt": "Red D1 keeps the puck high and shifts left. The high lane is open. What now?",
+          "options": [
+            {
+              "label": "Recover diagonally toward the high-middle lane",
+              "score": 2,
+              "end": [
+                [
+                  215,
+                  158
+                ],
+                [
+                  345,
+                  84
+                ],
+                [
+                  200,
+                  84
+                ],
+                [
+                  260,
+                  187
+                ],
+                [
+                  260,
+                  204
+                ]
+              ],
+              "feedback": "You regain a useful angle to the point without leaving blue D1 alone low.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Keep moving toward red F1 at the wall",
+              "score": 0,
+              "end": [
+                [
+                  306,
+                  86
+                ],
+                [
+                  345,
+                  84
+                ],
+                [
+                  200,
+                  84
+                ],
+                [
+                  260,
+                  187
+                ],
+                [
+                  260,
+                  204
+                ]
+              ],
+              "feedback": "Red D1 remains unpressured in a dangerous shooting position.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-02",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Shift across into the lane between red D1 and your net",
+      "Skate down toward red F1 after the pass"
+    ],
+    "explanation": "The pass reaches red D1, but you occupy the inside shooting lane while blue D1 protects low.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  },
+  {
+    "title": "First touch on a loose rim puck",
+    "category": "Puck retrieval",
+    "position": "Defense",
+    "difficulty": "Intermediate",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "D2",
+      "F2"
+    ],
+    "description": "Your net is at the top. A rimmed puck has slowed along the right boards. You are blue D1 (yellow outline) below and inside it. Red F1 is approaching from above-left. Blue D2 is across the zone and red F2 waits high on the left. What is your first move?",
+    "objective": "Arrive with an exit angle rather than stop in the pressure lane",
+    "skillTags": [
+      "retrieval",
+      "first touch",
+      "exit plan"
+    ],
+    "scene": [
+      [
+        305,
+        135
+      ],
+      [
+        288,
+        50
+      ],
+      [
+        105,
+        65
+      ],
+      [
+        357,
+        92
+      ],
+      [
+        90,
+        180
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Move your feet to collect toward the open lower-right ice",
+        "score": 2,
+        "end": [
+          [
+            338,
+            120
+          ],
+          [
+            322,
+            65
+          ],
+          [
+            105,
+            75
+          ],
+          [
+            359,
+            120
+          ],
+          [
+            90,
+            180
+          ]
+        ],
+        "feedback": "You reach the loose puck with your body on its inside and an open route away from red F1. No body check is needed.",
+        "recovery": {
+          "prompt": "You have the puck just off the boards. Red F1 follows from above. Where is your next safe touch?",
+          "options": [
+            {
+              "label": "Carry down the right side away from pressure",
+              "score": 2,
+              "end": [
+                [
+                  340,
+                  177
+                ],
+                [
+                  327,
+                  106
+                ],
+                [
+                  120,
+                  85
+                ],
+                [
+                  361,
+                  177
+                ],
+                [
+                  90,
+                  180
+                ]
+              ],
+              "feedback": "You keep control and separate from pressure.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Turn back up the wall toward F1",
+              "score": 0,
+              "end": [
+                [
+                  355,
+                  95
+                ],
+                [
+                  317,
+                  80
+                ],
+                [
+                  105,
+                  75
+                ],
+                [
+                  376,
+                  95
+                ],
+                [
+                  90,
+                  180
+                ]
+              ],
+              "feedback": "The gap shrinks and you lose your safe exit angle, although you still have the puck.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Wait inside and reach from your current spot",
+        "score": 0,
+        "end": [
+          [
+            305,
+            135
+          ],
+          [
+            338,
+            84
+          ],
+          [
+            105,
+            75
+          ],
+          [
+            355,
+            84
+          ],
+          [
+            90,
+            180
+          ]
+        ],
+        "feedback": "Red F1 arrives first and takes the puck. Your feet have not brought you into retrieval position.",
+        "recovery": {
+          "prompt": "Red F1 now controls the puck near the right wall. How can you recover without checking?",
+          "options": [
+            {
+              "label": "Contain from inside, keeping the path to your net guarded",
+              "score": 2,
+              "end": [
+                [
+                  290,
+                  93
+                ],
+                [
+                  340,
+                  124
+                ],
+                [
+                  130,
+                  79
+                ],
+                [
+                  357,
+                  124
+                ],
+                [
+                  100,
+                  169
+                ]
+              ],
+              "feedback": "You recover inside while F1 is kept to the outside lane.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Skate below the carrier toward the exit instead of protecting inside",
+              "score": 0,
+              "end": [
+                [
+                  351,
+                  166
+                ],
+                [
+                  338,
+                  65
+                ],
+                [
+                  105,
+                  75
+                ],
+                [
+                  355,
+                  65
+                ],
+                [
+                  90,
+                  180
+                ]
+              ],
+              "feedback": "F1 retains the puck near the goal line while you move below the play.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-03",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move your feet to collect toward the open lower-right ice",
+      "Wait inside and reach from your current spot"
+    ],
+    "explanation": "You reach the loose puck with your body on its inside and an open route away from red F1. No body check is needed.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  },
+  {
+    "title": "Track the passer on a give-and-go",
+    "category": "Defensive coverage",
+    "position": "Forward",
+    "difficulty": "Advanced",
+    "playerLabels": [
+      "F1",
+      "F1",
+      "D1",
+      "F2"
+    ],
+    "description": "Your net is at the top. You are blue F1 (yellow outline), inside red F1 on the left. Red F1 passes across to red F2 on the right and cuts toward your net. Blue D1 is already positioned to contain red F2. Which threat is yours?",
+    "objective": "Recognize the passer becoming the dangerous off-puck player",
+    "skillTags": [
+      "give-and-go defense",
+      "coverage rotation",
+      "off-puck tracking"
+    ],
+    "scene": [
+      [
+        125,
+        145
+      ],
+      [
+        72,
+        180
+      ],
+      [
+        260,
+        105
+      ],
+      [
+        89,
+        180
+      ],
+      [
+        320,
+        173
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Track red F1's inside cut while D1 handles the receiver",
+        "score": 2,
+        "end": [
+          [
+            157,
+            83
+          ],
+          [
+            112,
+            113
+          ],
+          [
+            270,
+            113
+          ],
+          [
+            303,
+            157
+          ],
+          [
+            320,
+            157
+          ]
+        ],
+        "feedback": "You remain goal-side of red F1 as the puck travels to red F2. Blue D1 can contain the receiver.",
+        "recovery": {
+          "prompt": "Red F1 continues toward the slot while red F2 holds the puck. How do you adjust?",
+          "options": [
+            {
+              "label": "Match red F1 toward the net while staying inside and goal-side",
+              "score": 2,
+              "end": [
+                [
+                  165,
+                  60
+                ],
+                [
+                  135,
+                  94
+                ],
+                [
+                  285,
+                  125
+                ],
+                [
+                  303,
+                  150
+                ],
+                [
+                  320,
+                  150
+                ]
+              ],
+              "feedback": "You stay between the cutter and the net, limiting the return pass.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Leave red F1 and drift toward the puck",
+              "score": 0,
+              "end": [
+                [
+                  245,
+                  171
+                ],
+                [
+                  145,
+                  76
+                ],
+                [
+                  285,
+                  125
+                ],
+                [
+                  162,
+                  76
+                ],
+                [
+                  320,
+                  150
+                ]
+              ],
+              "feedback": "Red F2 can return the puck to F1 in the low slot when you leave the cutter.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Follow the pass to help blue D1 on the right",
+        "score": 0,
+        "end": [
+          [
+            235,
+            151
+          ],
+          [
+            112,
+            113
+          ],
+          [
+            270,
+            100
+          ],
+          [
+            303,
+            157
+          ],
+          [
+            320,
+            157
+          ]
+        ],
+        "feedback": "Red F1 cuts into the left slot untracked. You duplicate your teammate's coverage.",
+        "recovery": {
+          "prompt": "Red F2 still has the puck and F1 is approaching the net. What is the first recovery?",
+          "options": [
+            {
+              "label": "Turn back toward the inside lane to get goal-side of F1",
+              "score": 2,
+              "end": [
+                [
+                  164,
+                  65
+                ],
+                [
+                  130,
+                  94
+                ],
+                [
+                  280,
+                  120
+                ],
+                [
+                  303,
+                  150
+                ],
+                [
+                  320,
+                  150
+                ]
+              ],
+              "feedback": "You regain a position between the cutter and the net before the return pass.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Continue toward red F2 even though D1 is there",
+              "score": 0,
+              "end": [
+                [
+                  266,
+                  168
+                ],
+                [
+                  145,
+                  76
+                ],
+                [
+                  280,
+                  105
+                ],
+                [
+                  162,
+                  76
+                ],
+                [
+                  320,
+                  150
+                ]
+              ],
+              "feedback": "The return pass finds red F1 uncovered in the slot.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-04",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Track red F1's inside cut while D1 handles the receiver",
+      "Follow the pass to help blue D1 on the right"
+    ],
+    "explanation": "You remain goal-side of red F1 as the puck travels to red F2. Blue D1 can contain the receiver.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  },
+  {
+    "title": "Walk the point to change the shooting lane",
+    "category": "Offense",
+    "position": "Defense",
+    "difficulty": "Advanced",
+    "playerLabels": [
+      "D1",
+      "F1",
+      "F1",
+      "D1"
+    ],
+    "description": "The opposing net is at the top. You are blue D1 (yellow outline) with the puck near the blue line in the middle. Red F1 is directly in your shooting lane. Blue F1 is available on the left side, and red D1 is guarding the inner slot. What is your best adjustment before releasing the puck?",
+    "objective": "Change the angle at the point rather than shoot into a block",
+    "skillTags": [
+      "point play",
+      "shooting lane",
+      "puck protection"
+    ],
+    "scene": [
+      [
+        200,
+        216
+      ],
+      [
+        200,
+        153
+      ],
+      [
+        77,
+        86
+      ],
+      [
+        179,
+        216
+      ],
+      [
+        155,
+        73
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Move laterally right with the puck to change the angle",
+        "score": 2,
+        "end": [
+          [
+            282,
+            211
+          ],
+          [
+            218,
+            163
+          ],
+          [
+            77,
+            86
+          ],
+          [
+            261,
+            211
+          ],
+          [
+            155,
+            73
+          ]
+        ],
+        "feedback": "You move the puck away from the original blocking lane and create time to scan.",
+        "recovery": {
+          "prompt": "Red F1 starts following to your right. Blue F1 moves into space on the far side. What is the next play?",
+          "options": [
+            {
+              "label": "Send a diagonal pass to blue F1's open stick",
+              "score": 2,
+              "end": [
+                [
+                  282,
+                  209
+                ],
+                [
+                  259,
+                  164
+                ],
+                [
+                  86,
+                  116
+                ],
+                [
+                  103,
+                  116
+                ],
+                [
+                  155,
+                  73
+                ]
+              ],
+              "feedback": "The diagonal pass finds blue F1 away from red D1.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Force the puck into the defender's closing lane",
+              "score": 0,
+              "end": [
+                [
+                  282,
+                  209
+                ],
+                [
+                  259,
+                  178
+                ],
+                [
+                  86,
+                  116
+                ],
+                [
+                  277,
+                  178
+                ],
+                [
+                  155,
+                  73
+                ]
+              ],
+              "feedback": "Red F1 intercepts the puck before it reaches the net.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Shoot immediately through red F1's lane",
+        "score": 0,
+        "end": [
+          [
+            200,
+            216
+          ],
+          [
+            200,
+            157
+          ],
+          [
+            77,
+            86
+          ],
+          [
+            182,
+            157
+          ],
+          [
+            155,
+            73
+          ]
+        ],
+        "feedback": "Red F1 blocks the release and controls the puck. You are still near the blue line.",
+        "recovery": {
+          "prompt": "Red F1 now controls and starts toward the blue line. How should you prevent an odd-player rush?",
+          "options": [
+            {
+              "label": "Back out toward the middle and contain the counterattack",
+              "score": 2,
+              "end": [
+                [
+                  250,
+                  232
+                ],
+                [
+                  200,
+                  198
+                ],
+                [
+                  100,
+                  115
+                ],
+                [
+                  182,
+                  198
+                ],
+                [
+                  155,
+                  91
+                ]
+              ],
+              "feedback": "You preserve a useful defensive gap and keep the attacker in front rather than reaching for a blocked shot.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Move deeper toward the net to chase the original shot",
+              "score": 0,
+              "end": [
+                [
+                  277,
+                  136
+                ],
+                [
+                  200,
+                  198
+                ],
+                [
+                  77,
+                  86
+                ],
+                [
+                  182,
+                  198
+                ],
+                [
+                  155,
+                  73
+                ]
+              ],
+              "feedback": "The puck carrier escapes toward the line behind your position.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-05",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Move laterally right with the puck to change the angle",
+      "Shoot immediately through red F1's lane"
+    ],
+    "explanation": "You move the puck away from the original blocking lane and create time to scan.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  },
+  {
+    "title": "Arrive late into the cutback lane",
+    "category": "Offense",
+    "position": "Forward",
+    "difficulty": "Advanced",
+    "playerLabels": [
+      "F1",
+      "D1",
+      "F2",
+      "D2"
+    ],
+    "description": "The opposing net is at the top. You are blue F1 (yellow outline) in the high middle. Blue F2 carries down the right wing; red D1 is moving with F2 and red D2 is guarding the low slot. F2 is approaching the goal line and may cut the puck back toward the middle. Where should you time your arrival?",
+    "objective": "Time an off-puck cutback option without skating into low coverage",
+    "skillTags": [
+      "timing",
+      "cutback",
+      "off-puck support"
+    ],
+    "scene": [
+      [
+        185,
+        181
+      ],
+      [
+        290,
+        115
+      ],
+      [
+        350,
+        135
+      ],
+      [
+        332,
+        135
+      ],
+      [
+        188,
+        72
+      ]
+    ],
+    "branches": [
+      {
+        "label": "Slow into open high-middle ice and be ready for a cutback",
+        "score": 2,
+        "end": [
+          [
+            179,
+            133
+          ],
+          [
+            294,
+            83
+          ],
+          [
+            350,
+            80
+          ],
+          [
+            332,
+            80
+          ],
+          [
+            193,
+            68
+          ]
+        ],
+        "feedback": "You leave F2 a passing lane behind the pressure while staying high of the low defender.",
+        "recovery": {
+          "prompt": "F2 reaches the right goal-line area. Red D1 drops toward F2. How do you make the cutback easier?",
+          "options": [
+            {
+              "label": "Move a few strides into the open high-right slot to receive",
+              "score": 2,
+              "end": [
+                [
+                  228,
+                  144
+                ],
+                [
+                  295,
+                  62
+                ],
+                [
+                  352,
+                  63
+                ],
+                [
+                  249,
+                  144
+                ],
+                [
+                  193,
+                  68
+                ]
+              ],
+              "feedback": "The cutback travels behind the pressure to your stick in the open slot.",
+              "id": "b0r0"
+            },
+            {
+              "label": "Drive straight into the low defender's coverage",
+              "score": 0,
+              "end": [
+                [
+                  160,
+                  83
+                ],
+                [
+                  295,
+                  62
+                ],
+                [
+                  352,
+                  63
+                ],
+                [
+                  334,
+                  63
+                ],
+                [
+                  193,
+                  61
+                ]
+              ],
+              "feedback": "Red D2 guards the low lane and F2 holds the puck rather than forcing it.",
+              "id": "b0r1"
+            }
+          ]
+        },
+        "id": "b0"
+      },
+      {
+        "label": "Sprint immediately to the low left post",
+        "score": 0,
+        "end": [
+          [
+            135,
+            82
+          ],
+          [
+            294,
+            83
+          ],
+          [
+            350,
+            80
+          ],
+          [
+            332,
+            80
+          ],
+          [
+            193,
+            68
+          ]
+        ],
+        "feedback": "You arrive deep beside red D2. F2 has no easy cutback into the middle.",
+        "recovery": {
+          "prompt": "F2 still has the puck and red D2 is protecting low. How do you create a better second option?",
+          "options": [
+            {
+              "label": "Curl back into the high slot behind the defenders",
+              "score": 2,
+              "end": [
+                [
+                  183,
+                  152
+                ],
+                [
+                  295,
+                  62
+                ],
+                [
+                  352,
+                  63
+                ],
+                [
+                  334,
+                  63
+                ],
+                [
+                  193,
+                  68
+                ]
+              ],
+              "feedback": "You reopen the cutback triangle and give F2 a visible outlet.",
+              "id": "b1r0"
+            },
+            {
+              "label": "Remain below the circles waiting for a cross-crease pass",
+              "score": 0,
+              "end": [
+                [
+                  135,
+                  55
+                ],
+                [
+                  295,
+                  62
+                ],
+                [
+                  352,
+                  63
+                ],
+                [
+                  334,
+                  63
+                ],
+                [
+                  193,
+                  68
+                ]
+              ],
+              "feedback": "Both red defenders protect the low routes. The puck remains with F2.",
+              "id": "b1r1"
+            }
+          ]
+        },
+        "id": "b1"
+      }
+    ],
+    "id": "HIQ-261227-06",
+    "createdAt": "2026-12-27",
+    "version": 2,
+    "duration": 3,
+    "sourceType": "hypothetical",
+    "handbookRefs": [],
+    "choices": [
+      "Slow into open high-middle ice and be ready for a cutback",
+      "Sprint immediately to the low left post"
+    ],
+    "explanation": "You leave F2 a passing lane behind the pressure while staying high of the low defender.",
+    "layout": 0,
+    "publishedAt": "2026-12-27T03:55:44.453Z"
+  }
 ]
